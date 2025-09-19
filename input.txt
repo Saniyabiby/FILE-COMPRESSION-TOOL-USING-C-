@@ -1,0 +1,7 @@
+Huffman coding is a compression algorithm used for lossless data compression.
+It assigns variable-length codes to input characters, with shorter codes assigned to more frequent characters.
+This results in smaller file sizes while allowing exact reconstruction of the original file.
+
+Example text for compression testing:
+Hello Hello Hello!
+Data compression makes storage efficient and transmission faster.
